@@ -1,0 +1,14 @@
+crear un backend debe ser capaz de saber si el cliente 
+ya compro maíz hace menos de un minuto para no permitirle comprar durante 1 minuto
+
+y el front debe avisar que intente más tarde
+
+
+
+se puede en memoria y en bd
+
+memoria se pierde la información por reinicio
+
+bd hay permanencia
+
+hacer en JS con react y bd posGrestSQL
